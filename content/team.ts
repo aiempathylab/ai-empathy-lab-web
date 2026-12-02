@@ -207,7 +207,7 @@ export const TEAM: Person[] = [
   {
     id: "danylo-provodov",
     name: "Danylo Provodov",
-    role: "Software Engineer, Independent",
+    role: "Software Engineer",
     group: "engineers",
     bio: "Danylo Provodov is a computer scientist and the Lab's technical backbone. He designs and builds the experimental infrastructure that makes our research possible, integrating empathic voice interfaces, product catalogs, and data pipelines into robust platforms for running large-scale behavioral experiments with real AI agents.",
     focus: [
@@ -221,7 +221,7 @@ export const TEAM: Person[] = [
   {
     id: "illia-orel",
     name: "Illia Orel",
-    role: "Software Engineer, Independent",
+    role: "Software Engineer",
     group: "engineers",
     bio: "Illia Orel is a computer scientist who develops web applications for the Lab's studies. He works on agentic AI applications, integrations with large language models and voice interfaces, and web tools that streamline post-study data processing. His focus is on turning researchers' ideas into efficient, reliable software.",
     focus: [
