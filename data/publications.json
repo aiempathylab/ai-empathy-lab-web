@@ -54,6 +54,24 @@
     },
     {
       "kind": "published",
+      "title": "Sentiment Analysis of the Public Opinion About AI-Generated Fashion Models",
+      "authors": "Kornacka, W., Rizun, N., & Sabatini, N.",
+      "year": 2026,
+      "venue": "International Conference on Human-Computer Interaction, Springer Nature Switzerland",
+      "detail": "pp. 75–90",
+      "href": "https://doi.org/10.1007/978-3-032-30089-8_6"
+    },
+    {
+      "kind": "published",
+      "title": "AI-Assisted Expert Usability Evaluation for Fashion Websites: Opportunities and Limitations",
+      "authors": "Marchiori, E., Sabatini, N., Manna, F., & Cantoni, L.",
+      "year": 2026,
+      "venue": "International Conference on Human-Computer Interaction, Springer Nature Switzerland",
+      "detail": "pp. 151–166",
+      "href": "https://doi.org/10.1007/978-3-032-30089-8_10"
+    },
+    {
+      "kind": "published",
       "title": "More than just a chat: A taxonomy of consumers' relationships with conversational AI agents and their well-being implications",
       "authors": "Alabed, A., Javornik, A., Gregory-Smith, D., & Casey, R.",
       "year": 2024,

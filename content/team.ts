@@ -15,6 +15,8 @@
  *   photo-7  Danylo Provodov   confirmed by Danylo
  *   photo-8  Illia Orel        supplied directly by Danylo
  *   photo-10 Yasmeen Masalmeh  supplied by Yasmeen via Danylo
+ *   photo-11 Nadzeya Sabatini  supplied via Danylo, the same shoot as her
+ *                              USI profile photo (search.usi.ch, 2026-12-06)
  * photo-7 and photo-8 were later replaced by Danylo with better originals;
  * photo-9 is deliberately unused, so the numbering matches what he sent.
  * Do NOT reorder these by the document's image order: the images are NOT
@@ -34,6 +36,7 @@ const PHOTO_BY_ID: Record<string, string> = {
   "danylo-provodov": "/team/photo-7.jpg",
   "illia-orel": "/team/photo-8.jpg",
   "yasmeen-masalmeh": "/team/photo-10.jpg",
+  "nadzeya-sabatini": "/team/photo-11.jpg",
 };
 
 /** The photo for a person, or undefined so the card falls back to initials. */
@@ -57,6 +60,10 @@ export interface Person {
   role: string;
   group: TeamGroup;
   affiliation?: string;
+  /** The institution, for structured data, when it is not the last part of
+      the affiliation line (a line that ends with a country). */
+  institution?: string;
+  /** Paragraphs are separated by a blank line ("\n\n"). */
   bio: string;
   focus?: string[];
   links: TeamLink[];
@@ -203,6 +210,29 @@ export const TEAM: Person[] = [
       { label: "ResearchGate", href: "https://www.researchgate.net/profile/Maqbool-Khan-2" },
     ],
     hue: "amber",
+  },
+  {
+    id: "nadzeya-sabatini",
+    name: "Dr. Nadzeya Sabatini",
+    role: "Research Scientist",
+    group: "scientists",
+    affiliation:
+      "Team Leader, USI-Università della Svizzera italiana, Switzerland",
+    institution: "USI-Università della Svizzera italiana",
+    bio: "Nadzeya Sabatini holds a PhD in Communication Sciences. She is a senior researcher and lecturer at the Institute of Digital Technologies for Communication within the Faculty of Communication, Culture, and Society at USI-Università della Svizzera italiana, Switzerland. She is the co-founder and the Academic Coordinator of the MSc in Digital Fashion Communication, a double-degree program between USI and Université Paris 1 Panthéon-Sorbonne, France. Nadzeya is the team leader in Digital Fashion Communication Research at the Institute of Digital Technologies for Communication (USI). Nadzeya Sabatini's experience includes a tenured appointment as Assistant Professor in Digital Transformation at Gdańsk University of Technology (Gdansk, Poland), in the Department of Informatics in Management (Faculty of Management and Economics), with a specialization in social informatics and communication management.\n\nNadzeya Sabatini's research explores how emerging technologies, including artificial intelligence, virtual personas, and digital twins, shape communication, consumer experiences, and human relationships. Through interdisciplinary research spanning technology adoption, communication management, and creative industries (including fashion and luxury), she investigates how innovation can be designed and communicated in ways that remain meaningful, trustworthy, and human-centered.",
+    focus: [
+      "Digital twins",
+      "Virtual influencers",
+      "Virtual personas",
+      "Agentic communication",
+    ],
+    links: [
+      { label: "Website", href: "https://search.usi.ch/it/persone/9869b5987fbe3b0153177205734de0b3/sabatini-nadzeya" },
+      { label: "Scholar", href: "https://scholar.google.com/citations?user=cDZJUdsAAAAJ&hl=en" },
+      { label: "LinkedIn", href: "https://www.linkedin.com/in/nadzeyasabatini/" },
+      { label: "ResearchGate", href: "https://www.researchgate.net/profile/Nadzeya-Sabatini" },
+    ],
+    hue: "teal",
   },
   {
     id: "danylo-provodov",

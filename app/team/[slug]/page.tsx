@@ -58,7 +58,9 @@ export default async function PersonPage({
             <p className={styles.affiliation}>{person.affiliation}</p>
           ) : null}
           <div className={`prose ${styles.bio}`}>
-            <p>{person.bio}</p>
+            {person.bio.split("\n\n").map((paragraph) => (
+              <p key={paragraph.slice(0, 40)}>{paragraph}</p>
+            ))}
           </div>
         </div>
 

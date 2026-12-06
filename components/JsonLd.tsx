@@ -130,12 +130,13 @@ function personRef(person: Person) {
  * focus, and the profiles under "Elsewhere", which are how an engine knows
  * this Alex Mari is the one on Google Scholar. The institution is the last
  * part of the affiliation line ("Assistant Professor of Marketing, American
- * University of Bahrain"), which is how every one of them is written.
+ * University of Bahrain"), unless the person names it apart because the line
+ * ends with a country.
  */
 export function ProfileJsonLd({ person }: { person: Person }) {
   const url = personUrl(person);
   const photo = photoFor(person.id);
-  const institution = person.affiliation?.split(", ").at(-1);
+  const institution = person.institution ?? person.affiliation?.split(", ").at(-1);
   return (
     <JsonLd
       data={{
@@ -152,7 +153,7 @@ export function ProfileJsonLd({ person }: { person: Person }) {
             ...personRef(person),
             ...(person.name.startsWith("Dr. ") ? { honorificPrefix: "Dr." } : {}),
             jobTitle: person.role,
-            description: person.bio,
+            description: person.bio.replace(/\n\n/g, " "),
             ...(photo ? { image: `${SITE.url}${photo}` } : {}),
             ...(person.focus?.length ? { knowsAbout: person.focus } : {}),
             ...(person.links.length ? { sameAs: person.links.map((link) => link.href) } : {}),
