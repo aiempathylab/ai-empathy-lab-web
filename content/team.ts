@@ -15,8 +15,8 @@
  *   photo-7  Danylo Provodov   confirmed by Danylo
  *   photo-8  Illia Orel        supplied directly by Danylo
  *   photo-10 Yasmeen Masalmeh  supplied by Yasmeen via Danylo
- *   photo-11 Nadzeya Sabatini  supplied via Danylo, the same shoot as her
- *                              USI profile photo (search.usi.ch, 2026-12-06)
+ *   photo-11 Nadzeya Sabatini  her USI profile photo (search.usi.ch), the
+ *                              same photo Danylo sent, at a higher resolution
  * photo-7 and photo-8 were later replaced by Danylo with better originals;
  * photo-9 is deliberately unused, so the numbering matches what he sent.
  * Do NOT reorder these by the document's image order: the images are NOT
