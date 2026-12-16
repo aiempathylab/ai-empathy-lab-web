@@ -59,7 +59,8 @@
       "year": 2026,
       "venue": "International Conference on Human-Computer Interaction, Springer Nature Switzerland",
       "detail": "pp. 75–90",
-      "href": "https://doi.org/10.1007/978-3-032-30089-8_6"
+      "href": "https://doi.org/10.1007/978-3-032-30089-8_6",
+      "projects": []
     },
     {
       "kind": "published",
@@ -68,7 +69,8 @@
       "year": 2026,
       "venue": "International Conference on Human-Computer Interaction, Springer Nature Switzerland",
       "detail": "pp. 151–166",
-      "href": "https://doi.org/10.1007/978-3-032-30089-8_10"
+      "href": "https://doi.org/10.1007/978-3-032-30089-8_10",
+      "projects": []
     },
     {
       "kind": "published",
@@ -101,7 +103,8 @@
       "year": 2024,
       "venue": "Journal of Interactive Marketing",
       "detail": "59(2), 117–134",
-      "href": "https://doi.org/10.1177/10949968231194905"
+      "href": "https://doi.org/10.1177/10949968231194905",
+      "projects": []
     },
     {
       "kind": "published",
@@ -110,7 +113,8 @@
       "year": 2023,
       "venue": "Artificial Intelligence in Marketing (Review of Marketing Research)",
       "detail": "273–308",
-      "href": "https://www.emerald.com/insight/content/doi/10.1108/S1548-643520230000020015/full/html"
+      "href": "https://www.emerald.com/insight/content/doi/10.1108/S1548-643520230000020015/full/html",
+      "projects": []
     },
     {
       "kind": "published",
@@ -130,7 +134,8 @@
       "authors": "Efthymiou, F., & Hildebrand, C.",
       "year": 2023,
       "venue": "IEEE Transactions on Affective Computing",
-      "href": "https://www.computer.org/csdl/journal/ta/2024/03/10316625/1S4z2mYuEGA"
+      "href": "https://www.computer.org/csdl/journal/ta/2024/03/10316625/1S4z2mYuEGA",
+      "projects": []
     },
     {
       "kind": "published",
@@ -163,7 +168,19 @@
       "year": 2022,
       "venue": "Technological Forecasting and Social Change",
       "detail": "182, 121786",
-      "href": "https://www.researchgate.net/publication/363021779_AI_anthropomorphism_and_its_effect_on_users'_self-congruence_and_self-AI_integration_A_theoretical_framework_and_research_agenda"
+      "href": "https://www.researchgate.net/publication/363021779_AI_anthropomorphism_and_its_effect_on_users'_self-congruence_and_self-AI_integration_A_theoretical_framework_and_research_agenda",
+      "projects": []
+    },
+    {
+      "kind": "working",
+      "title": "AI Agents versus Human Agents in Luxury Online Shopping: Why Empathy and Trust Are Not Enough",
+      "authors": "Mari, A., Uysal, E., & Sabatini, N.",
+      "year": 2026,
+      "venue": "SSRN",
+      "href": "https://papers.ssrn.com/sol3/papers.cfm?abstract_id=7778103",
+      "projects": [
+        "ai-empathy-agentic-commerce"
+      ]
     }
   ]
 }
