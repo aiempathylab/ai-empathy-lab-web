@@ -2,6 +2,17 @@
   "publications": [
     {
       "kind": "working",
+      "title": "AI Agents versus Human Agents in Luxury Online Shopping: Why Empathy and Trust Are Not Enough",
+      "authors": "Mari, A., Uysal, E., & Sabatini, N.",
+      "year": 2026,
+      "venue": "SSRN",
+      "href": "https://papers.ssrn.com/sol3/papers.cfm?abstract_id=7778103",
+      "projects": [
+        "ai-empathy-agentic-commerce"
+      ]
+    },
+    {
+      "kind": "working",
       "title": "The Right Time for AI Empathy in Voice Commerce: Attribution Processes and Product Category Shape Decision Satisfaction",
       "authors": "Mari, A., Uysal, D. E., Brooks, J., & Alabed, A.",
       "venue": "SSRN working paper",
@@ -170,17 +181,6 @@
       "detail": "182, 121786",
       "href": "https://www.researchgate.net/publication/363021779_AI_anthropomorphism_and_its_effect_on_users'_self-congruence_and_self-AI_integration_A_theoretical_framework_and_research_agenda",
       "projects": []
-    },
-    {
-      "kind": "working",
-      "title": "AI Agents versus Human Agents in Luxury Online Shopping: Why Empathy and Trust Are Not Enough",
-      "authors": "Mari, A., Uysal, E., & Sabatini, N.",
-      "year": 2026,
-      "venue": "SSRN",
-      "href": "https://papers.ssrn.com/sol3/papers.cfm?abstract_id=7778103",
-      "projects": [
-        "ai-empathy-agentic-commerce"
-      ]
     }
   ]
 }
